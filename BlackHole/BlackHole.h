@@ -119,7 +119,7 @@ enum
 //    Note also that we share a single mutex across all objects to be thread safe for the same reason.
 
 
-#define                             kPlugIn_BundleID                    "audio.existential.BlackHole2ch"
+#define                             kPlugIn_BundleID                    "audio.existential.BlackHole6ch"
 static pthread_mutex_t              gPlugIn_StateMutex                  = PTHREAD_MUTEX_INITIALIZER;
 static UInt32                       gPlugIn_RefCount                    = 0;
 static AudioServerPlugInHostRef     gPlugIn_Host                        = NULL;
@@ -151,7 +151,7 @@ static bool                         gMute_Master_Value                  = false;
 #define                             kManufacturer_Name                  "Existential Audio Inc."
 
 #define                             kLatency_Frame_Size                 0
-#define                             kNumber_Of_Channels                 2
+#define                             kNumber_Of_Channels                 6
 #define                             kBits_Per_Channel                   32
 #define                             kBytes_Per_Channel                  (kBits_Per_Channel/ 8)
 #define                             kBytes_Per_Frame                    (kNumber_Of_Channels * kBytes_Per_Channel)
